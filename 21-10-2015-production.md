@@ -9,6 +9,11 @@ Id  | Sample name
 512 | `DoubleEG_Run2015D-05Oct2015-v1_2015-10-20_p1_v0.1.1+74X-49-g662d269_TTAnalysis_12d3865`
 513 | `DoubleEG_Run2015D-PromptReco-v4_2015-10-20_p1_v0.1.1+74X-49-g662d269_TTAnalysis_12d3865`
 
+Dataset | Lumi
+----| -----------
+MuonEG | 1239.399287947
+DoubleMuon | 1252.532361764
+DoubleEG | 1147.954783552
 
 ## MC
 
