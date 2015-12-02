@@ -5,6 +5,7 @@ Id  | Sample name
 769 | `MuonEG_Run2015D-05Oct2015-v2_2015-10-20_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
 772 | `MuonEG_Run2015D-PromptReco-v4_2015-10-20_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
 771 | `DoubleMuon_Run2015D-05Oct2015-v1_2015-10-20_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
+774 | `DYJetsToLL_M-50_TuneCUETP8M1_13TeV-amcatnloFXFX_MiniAODv2_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
 
 
 Dataset | Lumi
