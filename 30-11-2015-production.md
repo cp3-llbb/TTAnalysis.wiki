@@ -19,6 +19,7 @@ DoubleEG |
 Id  | Sample name
 ----| -----------
 768 | `ST_tW_top_5f_inclusiveDecays_13TeV-powheg_MiniAODv2_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
+775 | `ST_tW_antitop_5f_inclusiveDecays_13TeV-powheg_MiniAODv2_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
 770 | `ST_s-channel_4f_leptonDecays_13TeV-amcatnlo_MiniAODv2_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
 773 | `ST_t-channel_4f_leptonDecays_13TeV-amcatnlo_MiniAODv2_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
 
