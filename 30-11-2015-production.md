@@ -1,12 +1,12 @@
 ## Data
 
-Id  | Sample name
-----| -----------
-769 | `MuonEG_Run2015D-05Oct2015-v2_2015-10-20_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
-772 | `MuonEG_Run2015D-PromptReco-v4_2015-10-20_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
-771 | `DoubleMuon_Run2015D-05Oct2015-v1_2015-10-20_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
-776 | `DoubleEG_Run2015D-05Oct2015-v1_2015-10-20_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
-777 | `DoubleEG_Run2015D-PromptReco-v4_2015-10-20_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
+Id  | Sample name | Lumi (/pb)
+----| ------------------------
+769 | `MuonEG_Run2015D-05Oct2015-v2_2015-10-20_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725` | 552.673
+772 | `MuonEG_Run2015D-PromptReco-v4_2015-10-20_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725` | 1541.058
+771 | `DoubleMuon_Run2015D-05Oct2015-v1_2015-10-20_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725` | 552.673
+776 | `DoubleEG_Run2015D-05Oct2015-v1_2015-10-20_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725` | 552.673
+777 | `DoubleEG_Run2015D-PromptReco-v4_2015-10-20_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725` | 1541.228
 
 
 Dataset | Lumi
