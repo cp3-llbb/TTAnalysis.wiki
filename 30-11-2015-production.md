@@ -25,3 +25,4 @@ Id  | Sample name
 770 | `ST_s-channel_4f_leptonDecays_13TeV-amcatnlo_MiniAODv2_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
 773 | `ST_t-channel_4f_leptonDecays_13TeV-amcatnlo_MiniAODv2_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
 774 | `DYJetsToLL_M-50_TuneCUETP8M1_13TeV-amcatnloFXFX_MiniAODv2_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
+780 | `DYJetsToLL_M-10to50_TuneCUETP8M1_13TeV-amcatnloFXFX_MiniAODv2_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
