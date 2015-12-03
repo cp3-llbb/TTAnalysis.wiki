@@ -11,9 +11,9 @@ Id  | Sample name | Lumi (/pb)
 
 Dataset | Lumi
 ----| -----------
-MuonEG | 
-DoubleMuon | 
-DoubleEG | 
+MuonEG | 2093.731
+DoubleMuon | 552.673
+DoubleEG | 2093.901
 
 ## MC
 
