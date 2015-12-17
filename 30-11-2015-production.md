@@ -27,3 +27,5 @@ Id  | Sample name
 774 | `DYJetsToLL_M-50_TuneCUETP8M1_13TeV-amcatnloFXFX_MiniAODv2_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
 780 | `DYJetsToLL_M-10to50_TuneCUETP8M1_13TeV-amcatnloFXFX_MiniAODv2_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
 781 | `TT_TuneCUETP8M1_13TeV-powheg-pythia8_MiniAODv2_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
+801 | `VVTo2L2Nu_13TeV_amcatnloFXFX_madspin_pythia8_MiniAODv2_v2_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
+802 | `WJetsToLNu_TuneCUETP8M1_13TeV-amcatnloFXFX-pythia8_MiniAODv2_v2_v1.1.0+7415-6-g42bf8af_TTAnalysis_e595725`
