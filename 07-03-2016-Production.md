@@ -8,9 +8,9 @@ Id  | Sample name
 
 Dataset | Lumi
 ----| -----------
-MuonEG | 1239.399287947
-DoubleMuon | 1252.532361764
-DoubleEG | 1147.954783552
+DoubleEG | 2245.440
+DoubleMuon | 2245.516
+MuonEG | 2245.561
 
 ## MC
 
